@@ -1,9 +1,0 @@
-numpy
-pandas
-torch
-torch-geometric
-networkx
-scikit-learn
-scipy
-matplotlib
-statsmodels
